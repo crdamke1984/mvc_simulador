@@ -1,0 +1,12 @@
+curl -G "http://localhost/mvc_simulador/controller/SensorController.php" \
+  --data-urlencode "action=adicionar" \
+  --data-urlencode "id=Sensor 1" \
+  --data-urlencode "tipo=Temperatura" \
+  --data-urlencode "valor=27.5" \
+  --data-urlencode "data_hora=2025-07-02 12:00:00"
+  
+  
+http://localhost/mvc_simulador
+
+http://localhost/mvc_simulador/dados/sensores.xml
+
